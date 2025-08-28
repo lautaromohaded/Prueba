@@ -4,3 +4,16 @@ Yaya
 U: Untracked (no lo sigue)
 A: Added (Agregado a Staging Area)
 M: Modificada
+
+boton2
+boton2
+boton2
+boton2
+boton2
+boton2
+boton2
+boton2
+boton2
+boton2
+boton2
+boton2
